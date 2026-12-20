@@ -1,1 +1,2 @@
 ample
+Fixed the login related bugs with new improvemnets in the hotfix branch
